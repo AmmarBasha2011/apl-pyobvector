@@ -3,7 +3,7 @@
  "package": "pyobvector",
  "version": "1.0.0",
  "title": "مكتبة pyobvector للغة APL",
- "description": "مكتبة pyobvector للغة APL. كلمات عربية للغة APL تلف حزمة pyobvector.",
+ "description": "تخزين المتجهات في OceanBase بأسماء عربية: المجموعات والمخططات والاستعلام.",
  "entry": "pyobvector_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
